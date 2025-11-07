@@ -1,0 +1,5 @@
+||youtube.com^
+||youtu.be^
+||ytimg.com^
+||googlevideo.com^
+||youtube-nocookie.com^
