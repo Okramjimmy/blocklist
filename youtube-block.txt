@@ -1,5 +1,12 @@
 ||youtube.com^
-||youtu.be^
+||www.youtube.com^
+||m.youtube.com^
+||youtubei.googleapis.com^
 ||ytimg.com^
+||yt3.ggpht.com^
 ||googlevideo.com^
+||youtu.be^
 ||youtube-nocookie.com^
+||youtube.googleapis.com^
+||youtube-ui.l.google.com^
+||youtube-ui.googleapis.com^
