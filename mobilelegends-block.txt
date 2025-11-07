@@ -1,0 +1,9 @@
+0.0.0.0 mobilelegends.com
+0.0.0.0 moba.garena.com
+0.0.0.0 moba.mobilelegends.com
+0.0.0.0 api.mobilelegends.com
+0.0.0.0 game.mobilelegends.com
+0.0.0.0 ml.youngjoygame.com
+0.0.0.0 ml.cdk.moonton.com
+0.0.0.0 moonton.com
+0.0.0.0 sdk.moonton.com
